@@ -1,20 +1,20 @@
 class Shipyard < Formula
   desc "CLI tool for managing project workflows with a nautical theme"
   homepage "https://github.com/NatoNathan/shipyard"
-  version "0.7.2"
+  version "0.7.3"
 
   if OS.mac? && Hardware::CPU.intel?
-    url "https://github.com/NatoNathan/shipyard/releases/download/v0.7.2/shipyard_v0.7.2_darwin_amd64.tar.gz"
-    sha256 "ff9a79b9318b758007225f5e039e2ac4f214ecd9e56e2b53ad164fb8052f780b"
+    url "https://github.com/NatoNathan/shipyard/releases/download/v0.7.3/shipyard_v0.7.3_darwin_amd64.tar.gz"
+    sha256 "0297a9e5a206756fa6140654df761094e49a29aa2eb57d0f7a0cf40e9a676fa0"
   elsif OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/NatoNathan/shipyard/releases/download/v0.7.2/shipyard_v0.7.2_darwin_arm64.tar.gz"
-    sha256 "283ca225ab0858a5de1f6d2c06811e41a2f03f00aa146c104f839aed01ff1f5b"
+    url "https://github.com/NatoNathan/shipyard/releases/download/v0.7.3/shipyard_v0.7.3_darwin_arm64.tar.gz"
+    sha256 "addf2f6ccdc766993bfcc4f030c406ed4dc16aa892c5cbb81d3fcabede7c4717"
   elsif OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/NatoNathan/shipyard/releases/download/v0.7.2/shipyard_v0.7.2_linux_amd64.tar.gz"
-    sha256 "81f71458165dc1c68307d94234841907686e555a91b469de41513b3308eddcb6"
+    url "https://github.com/NatoNathan/shipyard/releases/download/v0.7.3/shipyard_v0.7.3_linux_amd64.tar.gz"
+    sha256 "e54526e0fa5202885f771003312df14ed9cc680474de15def62e43eb86abfa5e"
   elsif OS.linux? && Hardware::CPU.arm?
-    url "https://github.com/NatoNathan/shipyard/releases/download/v0.7.2/shipyard_v0.7.2_linux_arm64.tar.gz"
-    sha256 "a78bd64161ca7236d22e49d451db50a9c1edecb58ca4d31dce96dc9da930d19a"
+    url "https://github.com/NatoNathan/shipyard/releases/download/v0.7.3/shipyard_v0.7.3_linux_arm64.tar.gz"
+    sha256 "1c3a100dbf0a89579bf832c4bcadfbe9ef4b246645662f35857ec15bedcb7f6f"
   end
 
   def install
@@ -23,6 +23,6 @@ class Shipyard < Formula
   end
 
   test do
-    assert_match "shipyard version 0.7.2", shell_output("#{bin}/shipyard version")
+    assert_match "shipyard version 0.7.3", shell_output("#{bin}/shipyard version")
   end
 end
